@@ -1,4 +1,4 @@
-# car-price-analysis
+# car price analysis
 
 CMP6202 - AI & ML Coursework
 
